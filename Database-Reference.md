@@ -6,10 +6,10 @@
 * Event_Attendees
 
 ## User
-ID (int), First_Name (Char), Last_Name(Char), Password(Hashed, Char), Position(?), Avatar(Char, name of png file)
+ID (int), First_Name (Char), Last_Name(Char) is necessary?, Email (Char), Password(Hashed, Char), Latitude (float), Longitude (float), Avatar(Char, name of png file)
 
 #### Questions
-* How is Position saved? X,Y coordinates or somehow else?
+* How is Position saved? X,Y coordinates or somehow else?  ----> in Class User as Latitude/Longitude
 
 ## User_Friends
 Friender_ID (int), Friendee_ID (int), Tracking_Flag (bool, Is this friend allowed to see my position?)
